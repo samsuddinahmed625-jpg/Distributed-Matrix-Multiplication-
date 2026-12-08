@@ -40,4 +40,4 @@ Different computers on the same network: start each worker with `worker 5001 any
 - A worker that stops responding without disconnecting will stall the master (no timeout).
 
 ## Author
-Samsuddin
+Samsuddin Ahmed
